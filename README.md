@@ -2,8 +2,6 @@
 
 A responsive landing page for a sample restaurant, Spice Leaf, built with HTML, CSS and Bootstrap.
 
-**Live demo:** https://shaziya290906-cpu.github.io/restaurant-landing-page/
-
 ## Features
 
 - Navigation bar that collapses into a menu on small screens
